@@ -1,9 +1,9 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/kOqwghv0)
 # ML Project — [Название проекта]
 
-**Студент:** [ФИО / Student ID]
+**Студент:** Пазынич Алина
 
-**Группа:** [Группа]
+**Группа:** БИВ232
 
 
 ## Оглавление
@@ -18,13 +18,13 @@
 
 ## Описание задачи
 
-<!-- Кратко опишите задачу: что предсказываем, какой датасет, метрика качества -->
+Предсказание рыночной стоимости подержанных люксовых часов на вторичном рынке.
 
-**Задача:** [Классификация / Регрессия / Кластеризация / ...]
+**Задача:** [Регрессия]
 
-**Датасет:** [Название и источник датасета]
+**Датасет:** [[Luxury Watch Listings](https://www.kaggle.com/datasets/philmorekoung11/luxury-watch-listings)]
 
-**Целевая метрика:** [Accuracy / F1 / RMSE / ...]
+**Целевая метрика:** [MAE]
 
 
 ## Структура репозитория
@@ -57,7 +57,7 @@
 Этот блок замените способом запуска вашего сервиса.
 ```bash
 # 1. Клонировать репозиторий
-git clone <url>
+git clone <https://github.com/hsemlcourse/hseml-group-project-tteam>
 cd <repo-name>
 
 # 2. Создать виртуальное окружение
