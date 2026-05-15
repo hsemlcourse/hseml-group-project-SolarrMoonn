@@ -1,0 +1,13 @@
+Model,MAE
+LightGBM tuned + LogY,6510.681208505271
+LightGBM,6535.429872609365
+LightGBM tuned + PCA(23) + LogY,6562.13253293491
+XGBoost,6593.740964556976
+Random Forest,6636.336208055241
+GradientBoosting,6667.395365157564
+CatBoost,6694.270266913455
+Linear Regression,7670.44371780902
+Ridge + PCA(50 компонент) + LogY,7672.441763717122
+Ridge + PCA(23 компонент) + LogY,8225.995378029593
+"Baseline (Linear, без FE, без log)",8277.824232079918
+Ridge + PCA(20 компонент) + LogY,8697.78693920029
