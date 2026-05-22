@@ -40,6 +40,7 @@
 │   ├── 02_baseline.ipynb       # Baseline-модель
 │   └── 03_experiments.ipynb    # Эксперименты и ablation study
 ├── presentation                # Презентация для защиты
+|    ├── slides.pdf
 ├── report
 │   ├── images                  # Изображения для отчёта
 │   └── report.md               # Финальный отчёт
@@ -49,8 +50,10 @@
 ├── tests
 │   └── test.py                 # Тесты пайплайна
 ├── requirements.txt
+└── app.py
 └── docker-compose.yaml
 └── Dockerfile
+└── main.py
 └── README.md
 ```
 
@@ -69,6 +72,18 @@ source .venv/bin/activate   # Linux/macOS
 
 # 3. Установить зависимости
 pip install -r requirements.txt
+```
+# 4. Для запуска приложения streamlit
+
+потребуется 2 терминала
+
+Сначала 
+```bash
+uvicorn main:app --reload
+```
+В другом терминале 
+```bash
+ streamlit run app.py
 ```
 
 ## Данные
